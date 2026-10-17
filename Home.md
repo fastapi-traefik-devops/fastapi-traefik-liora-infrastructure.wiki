@@ -2,4 +2,4 @@ This WiKi consolidates the architecture design and implementation details. The i
 
 ## Important documents
 
-- [Disaster recovery runbook](docs/runbooks/02-full-disaster-recovery.md) Full-host replacement, two Terraform/OpenTofu state strategies.
+- [Disaster recovery runbook](Runbook-—-Full-Host-Disaster-Recovery) Full-host replacement, two Terraform/OpenTofu state strategies.
